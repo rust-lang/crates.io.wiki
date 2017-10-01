@@ -1,3 +1,4 @@
 - [Cargo](https://github.com/rust-lang/cargo/)
 - [Docs.rs](https://github.com/onur/docs.rs)
 - [Cargobot](https://github.com/lfairy/hircine/issues) - @lfairy (uses `/api/v1/summary` only)
+- [Alfred Crates](https://github.com/FGRibreau/alfred-crates)
