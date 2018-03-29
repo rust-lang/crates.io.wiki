@@ -3,3 +3,4 @@
 - [Cargobot](https://github.com/lfairy/hircine/issues) - @lfairy (uses `/api/v1/summary` only)
 - [Alfred Crates](https://github.com/FGRibreau/alfred-crates)
 - [cargo-info](https://crates.io/crates/cargo-info) - (uses `/api/v1/crates/[cratename]`)
+- [Dependabot](https://dependabot.com) - (users `/api/v1/crates/[cratename]`)
